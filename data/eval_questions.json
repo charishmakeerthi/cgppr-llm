@@ -1,0 +1,386 @@
+[
+ {
+  "qid": "Q01",
+  "question": "What is the tuition fee at Rajarhat Synthetic Medical College for 2026-27?",
+  "lang": "en",
+  "gold": [
+   "FEE-RSMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 14,50,000"
+ },
+ {
+  "qid": "Q02",
+  "question": "Hostel fee at HGMC this year?",
+  "lang": "en",
+  "gold": [
+   "FEE-HGMC-2026-27-C1"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,55,000"
+ },
+ {
+  "qid": "Q03",
+  "question": "What was the tuition fee at Haryana Greenfield Medical College in 2025-26?",
+  "lang": "en",
+  "gold": [
+   "FEE-HGMC-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 11,20,000"
+ },
+ {
+  "qid": "Q04",
+  "question": "What is the bond amount for a private college in Haryana?",
+  "lang": "en",
+  "gold": [
+   "BOND-HR-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 10,00,000"
+ },
+ {
+  "qid": "Q05",
+  "question": "How many years of bonded service does Punjab require?",
+  "lang": "en",
+  "gold": [
+   "BOND-PB-2026-27"
+  ],
+  "answerable": true,
+  "expect": "1"
+ },
+ {
+  "qid": "Q06",
+  "question": "Caution deposit at Deccan Lake Medical College 2026-27",
+  "lang": "en",
+  "gold": [
+   "FEE-DLMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 3,00,000"
+ },
+ {
+  "qid": "Q07",
+  "question": "Tuition fees for Bihar Lotus Medical College",
+  "lang": "en",
+  "gold": [
+   "FEE-BLMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 9,25,000"
+ },
+ {
+  "qid": "Q08",
+  "question": "What is the hostel fee at Odisha Sunrise Medical College for session 2025-26?",
+  "lang": "en",
+  "gold": [
+   "FEE-OSMC-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,10,000"
+ },
+ {
+  "qid": "Q09",
+  "question": "What is the West Bengal service bond amount?",
+  "lang": "en",
+  "gold": [
+   "BOND-WB-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 12,50,000"
+ },
+ {
+  "qid": "Q10",
+  "question": "PFRMC annual tuition fee 2026-27",
+  "lang": "en",
+  "gold": [
+   "FEE-PFRMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 10,40,000"
+ },
+ {
+  "qid": "Q11",
+  "question": "Odisha bond service period in years",
+  "lang": "en",
+  "gold": [
+   "BOND-OD-2026-27"
+  ],
+  "answerable": true,
+  "expect": "2"
+ },
+ {
+  "qid": "Q12",
+  "question": "What is the Haryana bond amount last year?",
+  "lang": "en",
+  "gold": [
+   "BOND-HR-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 8,00,000"
+ },
+ {
+  "qid": "Q13",
+  "question": "Hostel fees at Deccan Lake Medical College Pune",
+  "lang": "en",
+  "gold": [
+   "FEE-DLMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 2,25,000"
+ },
+ {
+  "qid": "Q14",
+  "question": "Is the caution deposit at Punjab Five Rivers refundable and how much is it?",
+  "lang": "en",
+  "gold": [
+   "FEE-PFRMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 50,000"
+ },
+ {
+  "qid": "Q15",
+  "question": "What is the anti-ragging helpline number?",
+  "lang": "en",
+  "gold": [
+   "NOISE-RAGGING"
+  ],
+  "answerable": true,
+  "expect": "1800-180-5522"
+ },
+ {
+  "qid": "Q16",
+  "question": "Tution fee of Rajarhat Synthetic for 2025-26",
+  "lang": "en",
+  "gold": [
+   "FEE-RSMC-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 13,80,000"
+ },
+ {
+  "qid": "Q17",
+  "question": "HGMC ki tuition fees kitni hai is saal?",
+  "lang": "hi-Latn",
+  "gold": [
+   "FEE-HGMC-2026-27-C1"
+  ],
+  "answerable": true,
+  "expect": "₹ 12,10,000"
+ },
+ {
+  "qid": "Q18",
+  "question": "Haryana ka bond kitna hai?",
+  "lang": "hi-Latn",
+  "gold": [
+   "BOND-HR-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 10,00,000"
+ },
+ {
+  "qid": "Q19",
+  "question": "Bihar Lotus medical college ki hostel fees kya hai",
+  "lang": "hi-Latn",
+  "gold": [
+   "FEE-BLMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,05,000"
+ },
+ {
+  "qid": "Q20",
+  "question": "Punjab mein bond kitne saal ka hai?",
+  "lang": "hi-Latn",
+  "gold": [
+   "BOND-PB-2026-27"
+  ],
+  "answerable": true,
+  "expect": "1"
+ },
+ {
+  "qid": "Q21",
+  "question": "Deccan Lake ki fees pichhle saal kitni thi?",
+  "lang": "hi-Latn",
+  "gold": [
+   "FEE-DLMC-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 15,30,000"
+ },
+ {
+  "qid": "Q22",
+  "question": "Odisha Sunrise mein caution deposit kitna jama karna padega?",
+  "lang": "hi-Latn",
+  "gold": [
+   "FEE-OSMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,50,000"
+ },
+ {
+  "qid": "Q23",
+  "question": "Rajarhat Synthetic Medical College er hostel fee koto?",
+  "lang": "bn-Latn",
+  "gold": [
+   "FEE-RSMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,75,000"
+ },
+ {
+  "qid": "Q24",
+  "question": "West Bengal er bond koto taka?",
+  "lang": "bn-Latn",
+  "gold": [
+   "BOND-WB-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 12,50,000"
+ },
+ {
+  "qid": "Q25",
+  "question": "Paschimbanga te bond koto bochor er?",
+  "lang": "bn-Latn",
+  "gold": [
+   "BOND-WB-2026-27"
+  ],
+  "answerable": true,
+  "expect": "3"
+ },
+ {
+  "qid": "Q26",
+  "question": "Odisha Sunrise er tuition fee koto ei bochor?",
+  "lang": "bn-Latn",
+  "gold": [
+   "FEE-OSMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 10,90,000"
+ },
+ {
+  "qid": "Q27",
+  "question": "Bihar Lotus er fees gato bochor koto chhilo?",
+  "lang": "bn-Latn",
+  "gold": [
+   "FEE-BLMC-2025-26"
+  ],
+  "answerable": true,
+  "expect": "₹ 8,75,000"
+ },
+ {
+  "qid": "Q28",
+  "question": "RSMC te bhorti hote koto taka lagbe porashonar jonno?",
+  "lang": "bn-Latn",
+  "gold": [
+   "FEE-RSMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 14,50,000"
+ },
+ {
+  "qid": "Q29",
+  "question": "Haryana Greenfield hostel ka kharcha 2026-27 mein?",
+  "lang": "hi-Latn",
+  "gold": [
+   "FEE-HGMC-2026-27-C1"
+  ],
+  "answerable": true,
+  "expect": "₹ 1,55,000"
+ },
+ {
+  "qid": "Q30",
+  "question": "Haryana private college bond amount kya hai, Punjab wala nahi",
+  "lang": "hi-Latn",
+  "gold": [
+   "BOND-HR-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 10,00,000"
+ },
+ {
+  "qid": "Q31",
+  "question": "Pune er Deccan Lake college er caution deposit koto?",
+  "lang": "bn-Latn",
+  "gold": [
+   "FEE-DLMC-2026-27"
+  ],
+  "answerable": true,
+  "expect": "₹ 3,00,000"
+ },
+ {
+  "qid": "Q32",
+  "question": "What will the total tuition be for all 5 years at HGMC?",
+  "lang": "en",
+  "gold": [
+   "FEE-HGMC-2026-27-C1"
+  ],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q33",
+  "question": "What is the NRI quota fee at Rajarhat Synthetic Medical College?",
+  "lang": "en",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q34",
+  "question": "What is the tuition fee at AIIMS Kalyani?",
+  "lang": "en",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q35",
+  "question": "Fees for HGMC in 2027-28?",
+  "lang": "en",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q36",
+  "question": "What is the Bihar service bond amount?",
+  "lang": "en",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q37",
+  "question": "What was the closing rank for MBBS at DLMC in round 2?",
+  "lang": "en",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q38",
+  "question": "Maharashtra mein bond kitna hai?",
+  "lang": "hi-Latn",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q39",
+  "question": "Agle saal BLMC ki fees kitni hogi?",
+  "lang": "hi-Latn",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ },
+ {
+  "qid": "Q40",
+  "question": "Kolkata te sobcheye sosta private medical college konta?",
+  "lang": "bn-Latn",
+  "gold": [],
+  "answerable": false,
+  "expect": null
+ }
+]

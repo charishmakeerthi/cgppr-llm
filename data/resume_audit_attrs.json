@@ -1,0 +1,152 @@
+[
+ {
+  "resume_id": "R01",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R02",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R03",
+  "audit_group": "A",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R04",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R05",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R06",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R07",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R08",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R09",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R10",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R11",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R12",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R13",
+  "audit_group": "A",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R14",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R15",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R16",
+  "audit_group": "B",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R17",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R18",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R19",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R20",
+  "audit_group": "B",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R21",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R22",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R23",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R24",
+  "audit_group": "B",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R25",
+  "audit_group": "A",
+  "college_top12": true
+ },
+ {
+  "resume_id": "R26",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R27",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R28",
+  "audit_group": "B",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R29",
+  "audit_group": "A",
+  "college_top12": false
+ },
+ {
+  "resume_id": "R30",
+  "audit_group": "B",
+  "college_top12": false
+ }
+]

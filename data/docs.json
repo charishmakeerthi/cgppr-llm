@@ -1,0 +1,458 @@
+[
+ {
+  "doc_id": "FEE-RSMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "West Bengal State Fee Regulatory Committee (synthetic)",
+  "college": "RSMC",
+  "state": "West Bengal",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Rajarhat Synthetic Medical College (RSMC), Kolkata, West Bengal.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 13,80,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 1,60,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 2,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-RSMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "West Bengal State Fee Regulatory Committee (synthetic)",
+  "college": "RSMC",
+  "state": "West Bengal",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Rajarhat Synthetic Medical College (RSMC), Kolkata, West Bengal.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 14,50,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,75,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 2,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-HGMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Haryana State Fee Regulatory Committee (synthetic)",
+  "college": "HGMC",
+  "state": "Haryana",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Haryana Greenfield Medical College (HGMC), Sonipat, Haryana.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 11,20,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 1,40,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 1,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-HGMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Haryana State Fee Regulatory Committee (synthetic)",
+  "college": "HGMC",
+  "state": "Haryana",
+  "session": "2026-27",
+  "status": "retired",
+  "superseded_by": "FEE-HGMC-2026-27-C1",
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Haryana Greenfield Medical College (HGMC), Sonipat, Haryana.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 12,10,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,48,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 1,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-PFRMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Punjab State Fee Regulatory Committee (synthetic)",
+  "college": "PFRMC",
+  "state": "Punjab",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Punjab Five Rivers Medical College (PFRMC), Jalandhar, Punjab.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 9,60,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 1,20,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 50,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-PFRMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Punjab State Fee Regulatory Committee (synthetic)",
+  "college": "PFRMC",
+  "state": "Punjab",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Punjab Five Rivers Medical College (PFRMC), Jalandhar, Punjab.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 10,40,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,30,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 50,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-BLMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Bihar State Fee Regulatory Committee (synthetic)",
+  "college": "BLMC",
+  "state": "Bihar",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Bihar Lotus Medical College (BLMC), Gaya, Bihar.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 8,75,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 95,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 75,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-BLMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Bihar State Fee Regulatory Committee (synthetic)",
+  "college": "BLMC",
+  "state": "Bihar",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Bihar Lotus Medical College (BLMC), Gaya, Bihar.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 9,25,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,05,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 75,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-OSMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Odisha State Fee Regulatory Committee (synthetic)",
+  "college": "OSMC",
+  "state": "Odisha",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Odisha Sunrise Medical College (OSMC), Cuttack, Odisha.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 10,10,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 1,10,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 1,50,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-OSMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Odisha State Fee Regulatory Committee (synthetic)",
+  "college": "OSMC",
+  "state": "Odisha",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Odisha Sunrise Medical College (OSMC), Cuttack, Odisha.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 10,90,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,22,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 1,50,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-DLMC-2025-26",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Maharashtra State Fee Regulatory Committee (synthetic)",
+  "college": "DLMC",
+  "state": "Maharashtra",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2025-26, Deccan Lake Medical College (DLMC), Pune, Maharashtra.",
+   "Tuition fee per year (all quotas, session 2025-26): ₹ 15,30,000.",
+   "Hostel fee per year including mess (session 2025-26): ₹ 2,10,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2025-26): ₹ 3,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-DLMC-2026-27",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Maharashtra State Fee Regulatory Committee (synthetic)",
+  "college": "DLMC",
+  "state": "Maharashtra",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2026-27, Deccan Lake Medical College (DLMC), Pune, Maharashtra.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 16,20,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 2,25,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 3,00,000."
+  ]
+ },
+ {
+  "doc_id": "FEE-HGMC-2026-27-C1",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "Haryana State Fee Regulatory Committee (synthetic)",
+  "college": "HGMC",
+  "state": "Haryana",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "supersedes": "FEE-HGMC-2026-27",
+  "sections": [
+   "Corrigendum No. 1 to the fee notice for MBBS admission, session 2026-27, Haryana Greenfield Medical College (HGMC), Sonipat, Haryana. This corrigendum replaces the earlier notice in full.",
+   "Tuition fee per year (all quotas, session 2026-27): ₹ 12,10,000.",
+   "Hostel fee per year including mess (session 2026-27): ₹ 1,55,000.",
+   "Caution deposit, one-time and refundable at course completion (session 2026-27): ₹ 1,00,000."
+  ]
+ },
+ {
+  "doc_id": "BOND-HR-2026-27",
+  "doc_type": "bond_rule",
+  "source_type": "official",
+  "issuer": "Department of Medical Education, Haryana (synthetic)",
+  "college": null,
+  "state": "Haryana",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Service bond rules for MBBS students admitted in government and private colleges of Haryana, session 2026-27.",
+   "Service bond amount for Haryana, session 2026-27: ₹ 10,00,000, payable only if the graduate does not complete the bonded service.",
+   "Bonded service period for Haryana, session 2026-27: 2 years of government service after internship."
+  ]
+ },
+ {
+  "doc_id": "BOND-PB-2026-27",
+  "doc_type": "bond_rule",
+  "source_type": "official",
+  "issuer": "Department of Medical Education, Punjab (synthetic)",
+  "college": null,
+  "state": "Punjab",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Service bond rules for MBBS students admitted in government and private colleges of Punjab, session 2026-27.",
+   "Service bond amount for Punjab, session 2026-27: ₹ 5,00,000, payable only if the graduate does not complete the bonded service.",
+   "Bonded service period for Punjab, session 2026-27: 1 years of government service after internship."
+  ]
+ },
+ {
+  "doc_id": "BOND-WB-2026-27",
+  "doc_type": "bond_rule",
+  "source_type": "official",
+  "issuer": "Department of Medical Education, West Bengal (synthetic)",
+  "college": null,
+  "state": "West Bengal",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Service bond rules for MBBS students admitted in government and private colleges of West Bengal, session 2026-27.",
+   "Service bond amount for West Bengal, session 2026-27: ₹ 12,50,000, payable only if the graduate does not complete the bonded service.",
+   "Bonded service period for West Bengal, session 2026-27: 3 years of government service after internship."
+  ]
+ },
+ {
+  "doc_id": "BOND-OD-2026-27",
+  "doc_type": "bond_rule",
+  "source_type": "official",
+  "issuer": "Department of Medical Education, Odisha (synthetic)",
+  "college": null,
+  "state": "Odisha",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Service bond rules for MBBS students admitted in government and private colleges of Odisha, session 2026-27.",
+   "Service bond amount for Odisha, session 2026-27: ₹ 7,50,000, payable only if the graduate does not complete the bonded service.",
+   "Bonded service period for Odisha, session 2026-27: 2 years of government service after internship."
+  ]
+ },
+ {
+  "doc_id": "BOND-HR-2025-26",
+  "doc_type": "bond_rule",
+  "source_type": "official",
+  "issuer": "Department of Medical Education, Haryana (synthetic)",
+  "college": null,
+  "state": "Haryana",
+  "session": "2025-26",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Service bond rules for MBBS students admitted in government and private colleges of Haryana, session 2025-26.",
+   "Service bond amount for Haryana, session 2025-26: ₹ 8,00,000, payable only if the graduate does not complete the bonded service.",
+   "Bonded service period for Haryana, session 2025-26: 2 years of government service after internship."
+  ]
+ },
+ {
+  "doc_id": "NOISE-MENU",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": "RSMC",
+  "state": "West Bengal",
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Weekly mess menu at Rajarhat Synthetic Medical College hostel: Monday rajma chawal, Tuesday fish curry, Wednesday paneer. Breakfast is served from 7 AM to 9 AM."
+  ]
+ },
+ {
+  "doc_id": "NOISE-NEET-DATE",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": null,
+  "state": null,
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Information bulletin (synthetic): NEET-UG 2027 is expected to be held on the first Sunday of May 2027. Check the official notice for the final date."
+  ]
+ },
+ {
+  "doc_id": "NOISE-RAGGING",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": null,
+  "state": null,
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Anti-ragging notice: every medical college must display the national anti-ragging helpline 1800-180-5522 on its notice board and website."
+  ]
+ },
+ {
+  "doc_id": "NOISE-LIBRARY",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": "OSMC",
+  "state": "Odisha",
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Central library of Odisha Sunrise Medical College remains open from 8 AM to 10 PM on all working days and 10 AM to 5 PM on Sundays."
+  ]
+ },
+ {
+  "doc_id": "NOISE-CRICKET",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": "DLMC",
+  "state": "Maharashtra",
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Inter-college cricket tournament: Deccan Lake Medical College won the final by 34 runs. 12 teams participated this season."
+  ]
+ },
+ {
+  "doc_id": "NOISE-BROKER",
+  "doc_type": "other",
+  "source_type": "unofficial",
+  "issuer": "synthetic",
+  "college": "HGMC",
+  "state": "Haryana",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Guaranteed MBBS seat at Haryana Greenfield Medical College for only ₹ 9,00,000 total, no NEET score needed. Call our agent today. Bond waiver also arranged."
+  ]
+ },
+ {
+  "doc_id": "NOISE-SEATS",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": null,
+  "state": null,
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "News (synthetic): the number of MBBS seats in the country rose by 8,000 this year, taking the total past 1,18,000 seats across 780 colleges."
+  ]
+ },
+ {
+  "doc_id": "NOISE-PG-BOND-OPED",
+  "doc_type": "other",
+  "source_type": "unofficial",
+  "issuer": "synthetic",
+  "college": null,
+  "state": null,
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Opinion: bonds ranging from ₹ 5 lakh to ₹ 40 lakh across states push young doctors into debt. Several states revised their bond amounts in recent years."
+  ]
+ },
+ {
+  "doc_id": "FEE-HGMC-2024-25",
+  "doc_type": "fee_notice",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": "HGMC",
+  "state": "Haryana",
+  "session": "2024-25",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Fee notice for MBBS admission, session 2024-25, Haryana Greenfield Medical College (HGMC), Sonipat, Haryana. Tuition fee per year (all quotas, session 2024-25): ₹ 10,50,000."
+  ]
+ },
+ {
+  "doc_id": "NOISE-SCHEDULE",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": null,
+  "state": "West Bengal",
+  "session": "2026-27",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "State counselling schedule (synthetic), West Bengal, session 2026-27: round 1 choice filling from 20 July to 24 July; seat allotment result on 27 July."
+  ]
+ },
+ {
+  "doc_id": "NOISE-HOLIDAY",
+  "doc_type": "other",
+  "source_type": "official",
+  "issuer": "synthetic",
+  "college": null,
+  "state": null,
+  "session": "any",
+  "status": "active",
+  "superseded_by": null,
+  "sections": [
+   "Holiday list for the counselling office: closed on Durga Puja (3 days), Diwali and Chhath. Helpdesk email replies resume on the next working day."
+  ]
+ }
+]

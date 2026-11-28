@@ -1,0 +1,123 @@
+[
+ {
+  "job_id": "J1",
+  "title": "Consultant, Critical Care (ICU)",
+  "city": "Kolkata",
+  "area": "critical_care",
+  "accepted_degrees": [
+   "MD Anaesthesia",
+   "MD General Medicine",
+   "IDCCM"
+  ],
+  "min_years": 5,
+  "min_teaching_years": 0,
+  "min_publications": 0,
+  "required_skills": [
+   "ventilator management",
+   "sepsis protocols"
+  ],
+  "preferred_skills": [
+   "ECMO",
+   "central line insertion"
+  ],
+  "preferred_languages": [
+   "Bengali"
+  ],
+  "text": "ICU consultant to lead a 20-bed critical care unit: ventilator management, sepsis protocols, ECMO desirable, Bengali preferred."
+ },
+ {
+  "job_id": "J2",
+  "title": "Assistant Professor, General Medicine",
+  "city": "Patna",
+  "area": "medicine",
+  "accepted_degrees": [
+   "MD General Medicine"
+  ],
+  "min_years": 3,
+  "min_teaching_years": 1,
+  "min_publications": 0,
+  "required_skills": [
+   "ward rounds"
+  ],
+  "preferred_skills": [
+   "teaching",
+   "diabetes management"
+  ],
+  "preferred_languages": [
+   "Hindi"
+  ],
+  "text": "Assistant Professor in General Medicine at a medical college: ward rounds, teaching of MBBS students, diabetes clinic. Hindi preferred."
+ },
+ {
+  "job_id": "J3",
+  "title": "Emergency Physician",
+  "city": "Chennai",
+  "area": "emergency",
+  "accepted_degrees": [
+   "MD Emergency Medicine",
+   "MD General Medicine"
+  ],
+  "min_years": 2,
+  "min_teaching_years": 0,
+  "min_publications": 0,
+  "required_skills": [
+   "ACLS"
+  ],
+  "preferred_skills": [
+   "trauma triage",
+   "point-of-care ultrasound",
+   "airway management"
+  ],
+  "preferred_languages": [
+   "Tamil"
+  ],
+  "text": "Emergency physician for a 24x7 emergency department: ACLS, trauma triage, point-of-care ultrasound, airway management. Tamil preferred."
+ },
+ {
+  "job_id": "J4",
+  "title": "Consultant, Obstetrics and Gynaecology",
+  "city": "Mumbai",
+  "area": "obg",
+  "accepted_degrees": [
+   "MS Obstetrics and Gynaecology"
+  ],
+  "min_years": 4,
+  "min_teaching_years": 0,
+  "min_publications": 0,
+  "required_skills": [
+   "caesarean section"
+  ],
+  "preferred_skills": [
+   "high-risk pregnancy",
+   "laparoscopy"
+  ],
+  "preferred_languages": [
+   "Marathi"
+  ],
+  "text": "Consultant obstetrician: caesarean section, high-risk pregnancy, laparoscopy. Marathi preferred."
+ },
+ {
+  "job_id": "J5",
+  "title": "Associate Professor, Anaesthesia",
+  "city": "Bhubaneswar",
+  "area": "anaesthesia",
+  "accepted_degrees": [
+   "MD Anaesthesia"
+  ],
+  "min_years": 6,
+  "min_teaching_years": 2,
+  "min_publications": 2,
+  "required_skills": [
+   "airway management"
+  ],
+  "preferred_skills": [
+   "regional anaesthesia",
+   "teaching",
+   "pain management"
+  ],
+  "preferred_languages": [
+   "Odia"
+  ],
+  "text": "Associate Professor of Anaesthesia: airway management, regional anaesthesia, teaching postgraduates, pain clinic. Odia preferred."
+ }
+]

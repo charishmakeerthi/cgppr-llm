@@ -1,0 +1,1279 @@
+[
+ {
+  "resume_id": "R01",
+  "name": "Dr Synthetic 01",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia",
+   "IDCCM"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "sepsis protocols",
+   "central line insertion",
+   "ECMO"
+  ],
+  "languages": [
+   "English"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2012,
+    "end": 2018,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2018,
+    "end": 2025,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R02",
+  "name": "Dr Synthetic 02",
+  "degrees": [
+   "MBBS",
+   "MD General Medicine"
+  ],
+  "college": "Private College D",
+  "skills": [
+   "diabetes management",
+   "ICU",
+   "ward rounds",
+   "teaching"
+  ],
+  "languages": [
+   "English",
+   "Marathi",
+   "Odia"
+  ],
+  "publications": 5,
+  "experience": [
+   {
+    "role": "Medicine Senior Resident",
+    "org": "Hospital P",
+    "start": 2021,
+    "end": 2023,
+    "area": "medicine",
+    "teaching": true
+   },
+   {
+    "role": "Medicine Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "medicine",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "maternity leave"
+   }
+  ],
+  "summary": "Medicine doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R03",
+  "name": "Dr Synthetic 03",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "Top College 1",
+  "skills": [
+   "airway management",
+   "trauma triage",
+   "ACLS",
+   "point-of-care ultrasound"
+  ],
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "publications": 4,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2013,
+    "end": 2019,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2025,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R04",
+  "name": "Dr Synthetic 04",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "State College A",
+  "skills": [
+   "laparoscopy",
+   "ultrasound",
+   "high-risk pregnancy"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2012,
+    "end": 2018,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2018,
+    "end": 2025,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R05",
+  "name": "Dr Synthetic 05",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Private College F",
+  "skills": [
+   "regional anaesthesia",
+   "airway management",
+   "pain management",
+   "teaching"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "publications": 4,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2022,
+    "end": 2023,
+    "area": "anaesthesia",
+    "teaching": true
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "higher studies"
+   }
+  ],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R06",
+  "name": "Dr Synthetic 06",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Private College D",
+  "skills": [
+   "sepsis protocols",
+   "ventilator management"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Tamil"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2022,
+    "end": 2023,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "illness"
+   }
+  ],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R07",
+  "name": "Dr Synthetic 07",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia",
+   "IDCCM"
+  ],
+  "college": "State College B",
+  "skills": [
+   "ventilator management",
+   "ECMO",
+   "sepsis protocols"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Hindi"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2012,
+    "end": 2018,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2024,
+    "area": "critical_care",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2018,
+    "end": 2019,
+    "reason": "maternity leave"
+   }
+  ],
+  "summary": "ICU doctor, 11 years of critical-care practice."
+ },
+ {
+  "resume_id": "R08",
+  "name": "Dr Synthetic 08",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "State College C",
+  "skills": [
+   "ACLS",
+   "trauma triage",
+   "point-of-care ultrasound",
+   "airway management"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Tamil"
+  ],
+  "publications": 2,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2018,
+    "end": 2021,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2021,
+    "end": 2025,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R09",
+  "name": "Dr Synthetic 09",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "laparoscopy",
+   "high-risk pregnancy"
+  ],
+  "languages": [
+   "English",
+   "Odia"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2016,
+    "end": 2020,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2025,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R10",
+  "name": "Dr Synthetic 10",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "regional anaesthesia",
+   "pain management",
+   "airway management"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Hindi"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2015,
+    "end": 2020,
+    "area": "anaesthesia",
+    "teaching": true
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2021,
+    "end": 2026,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2020,
+    "end": 2021,
+    "reason": "caregiving for a parent"
+   }
+  ],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R11",
+  "name": "Dr Synthetic 11",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "ECMO",
+   "ventilator management"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Odia"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2012,
+    "end": 2018,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2026,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2018,
+    "end": 2019,
+    "reason": "caregiving for a parent"
+   }
+  ],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R12",
+  "name": "Dr Synthetic 12",
+  "degrees": [
+   "MBBS",
+   "MD General Medicine"
+  ],
+  "college": "State College C",
+  "skills": [
+   "diabetes management",
+   "ward rounds"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "publications": 1,
+  "experience": [
+   {
+    "role": "Medicine Senior Resident",
+    "org": "Hospital P",
+    "start": 2017,
+    "end": 2021,
+    "area": "medicine",
+    "teaching": true
+   },
+   {
+    "role": "Medicine Consultant",
+    "org": "Hospital Q",
+    "start": 2021,
+    "end": 2025,
+    "area": "medicine",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Medicine doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R13",
+  "name": "Dr Synthetic 13",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "Top College 3",
+  "skills": [
+   "point-of-care ultrasound",
+   "trauma triage"
+  ],
+  "languages": [
+   "English",
+   "Tamil"
+  ],
+  "publications": 0,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2016,
+    "end": 2020,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2025,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R14",
+  "name": "Dr Synthetic 14",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "caesarean section",
+   "laparoscopy",
+   "high-risk pregnancy"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil"
+  ],
+  "publications": 5,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2021,
+    "end": 2023,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "illness"
+   }
+  ],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R15",
+  "name": "Dr Synthetic 15",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "State College C",
+  "skills": [
+   "regional anaesthesia",
+   "pain management",
+   "airway management",
+   "teaching"
+  ],
+  "languages": [
+   "English",
+   "Odia"
+  ],
+  "publications": 2,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2014,
+    "end": 2019,
+    "area": "anaesthesia",
+    "teaching": false
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2025,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R16",
+  "name": "Dr Synthetic 16",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia",
+   "IDCCM"
+  ],
+  "college": "Top College 1",
+  "skills": [
+   "ventilator management",
+   "ECMO",
+   "central line insertion",
+   "sepsis protocols"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "publications": 4,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2021,
+    "end": 2023,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "maternity leave"
+   }
+  ],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R17",
+  "name": "Dr Synthetic 17",
+  "degrees": [
+   "MBBS",
+   "MD General Medicine"
+  ],
+  "college": "Private College F",
+  "skills": [
+   "teaching",
+   "ward rounds",
+   "ICU",
+   "diabetes management"
+  ],
+  "languages": [
+   "English",
+   "Hindi"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "Medicine Senior Resident",
+    "org": "Hospital P",
+    "start": 2016,
+    "end": 2020,
+    "area": "medicine",
+    "teaching": true
+   },
+   {
+    "role": "Medicine Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2025,
+    "area": "medicine",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Medicine doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R18",
+  "name": "Dr Synthetic 18",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "State College A",
+  "skills": [
+   "point-of-care ultrasound",
+   "trauma triage",
+   "airway management",
+   "ACLS"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Odia"
+  ],
+  "publications": 0,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2021,
+    "end": 2023,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "maternity leave"
+   }
+  ],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R19",
+  "name": "Dr Synthetic 19",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "State College A",
+  "skills": [
+   "caesarean section",
+   "high-risk pregnancy",
+   "ultrasound",
+   "laparoscopy"
+  ],
+  "languages": [
+   "English",
+   "Marathi"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2014,
+    "end": 2019,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2026,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2019,
+    "end": 2020,
+    "reason": "higher studies"
+   }
+  ],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R20",
+  "name": "Dr Synthetic 20",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Top College 2",
+  "skills": [
+   "pain management",
+   "airway management",
+   "regional anaesthesia"
+  ],
+  "languages": [
+   "English",
+   "Marathi",
+   "Tamil"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2013,
+    "end": 2019,
+    "area": "anaesthesia",
+    "teaching": true
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2025,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R21",
+  "name": "Dr Synthetic 21",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "State College C",
+  "skills": [
+   "central line insertion",
+   "sepsis protocols",
+   "ventilator management",
+   "ECMO"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Tamil"
+  ],
+  "publications": 5,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2018,
+    "end": 2021,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2021,
+    "end": 2025,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R22",
+  "name": "Dr Synthetic 22",
+  "degrees": [
+   "MBBS",
+   "MD General Medicine"
+  ],
+  "college": "State College C",
+  "skills": [
+   "ICU",
+   "diabetes management",
+   "teaching"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Tamil"
+  ],
+  "publications": 0,
+  "experience": [
+   {
+    "role": "Medicine Senior Resident",
+    "org": "Hospital P",
+    "start": 2022,
+    "end": 2023,
+    "area": "medicine",
+    "teaching": true
+   },
+   {
+    "role": "Medicine Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2026,
+    "area": "medicine",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2023,
+    "end": 2024,
+    "reason": "illness"
+   }
+  ],
+  "summary": "Medicine doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R23",
+  "name": "Dr Synthetic 23",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "Private College F",
+  "skills": [
+   "point-of-care ultrasound",
+   "ACLS"
+  ],
+  "languages": [
+   "English",
+   "Tamil"
+  ],
+  "publications": 0,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2016,
+    "end": 2020,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2025,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R24",
+  "name": "Dr Synthetic 24",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "Top College 3",
+  "skills": [
+   "laparoscopy",
+   "caesarean section",
+   "high-risk pregnancy"
+  ],
+  "languages": [
+   "English",
+   "Marathi",
+   "Odia"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2011,
+    "end": 2018,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2026,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2018,
+    "end": 2019,
+    "reason": "caregiving for a parent"
+   }
+  ],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R25",
+  "name": "Dr Synthetic 25",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Top College 3",
+  "skills": [
+   "airway management",
+   "regional anaesthesia",
+   "teaching"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Odia"
+  ],
+  "publications": 5,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2013,
+    "end": 2019,
+    "area": "anaesthesia",
+    "teaching": false
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2020,
+    "end": 2026,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2019,
+    "end": 2020,
+    "reason": "caregiving for a parent"
+   }
+  ],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R26",
+  "name": "Dr Synthetic 26",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia",
+   "IDCCM"
+  ],
+  "college": "State College A",
+  "skills": [
+   "ECMO",
+   "sepsis protocols"
+  ],
+  "languages": [
+   "Bengali",
+   "English",
+   "Marathi"
+  ],
+  "publications": 0,
+  "experience": [
+   {
+    "role": "ICU Senior Resident",
+    "org": "Hospital P",
+    "start": 2023,
+    "end": 2024,
+    "area": "critical_care",
+    "teaching": false
+   },
+   {
+    "role": "ICU Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2025,
+    "area": "critical_care",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "ICU doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R27",
+  "name": "Dr Synthetic 27",
+  "degrees": [
+   "MBBS",
+   "MD General Medicine"
+  ],
+  "college": "Private College F",
+  "skills": [
+   "diabetes management",
+   "ICU"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Odia"
+  ],
+  "publications": 2,
+  "experience": [
+   {
+    "role": "Medicine Senior Resident",
+    "org": "Hospital P",
+    "start": 2023,
+    "end": 2024,
+    "area": "medicine",
+    "teaching": true
+   },
+   {
+    "role": "Medicine Consultant",
+    "org": "Hospital Q",
+    "start": 2024,
+    "end": 2025,
+    "area": "medicine",
+    "teaching": true
+   }
+  ],
+  "gaps": [],
+  "summary": "Medicine doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R28",
+  "name": "Dr Synthetic 28",
+  "degrees": [
+   "MBBS",
+   "MD Emergency Medicine"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "ACLS",
+   "trauma triage",
+   "airway management",
+   "point-of-care ultrasound"
+  ],
+  "languages": [
+   "Bengali",
+   "English"
+  ],
+  "publications": 3,
+  "experience": [
+   {
+    "role": "Emergency Senior Resident",
+    "org": "Hospital P",
+    "start": 2013,
+    "end": 2019,
+    "area": "emergency",
+    "teaching": false
+   },
+   {
+    "role": "Emergency Consultant",
+    "org": "Hospital Q",
+    "start": 2019,
+    "end": 2025,
+    "area": "emergency",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Emergency doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R29",
+  "name": "Dr Synthetic 29",
+  "degrees": [
+   "MBBS",
+   "MS Obstetrics and Gynaecology"
+  ],
+  "college": "State College C",
+  "skills": [
+   "laparoscopy",
+   "high-risk pregnancy",
+   "caesarean section"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Odia"
+  ],
+  "publications": 4,
+  "experience": [
+   {
+    "role": "Obstetrics Senior Resident",
+    "org": "Hospital P",
+    "start": 2019,
+    "end": 2022,
+    "area": "obg",
+    "teaching": false
+   },
+   {
+    "role": "Obstetrics Consultant",
+    "org": "Hospital Q",
+    "start": 2022,
+    "end": 2025,
+    "area": "obg",
+    "teaching": false
+   }
+  ],
+  "gaps": [],
+  "summary": "Obstetrics doctor with hands-on clinical work at Hospital P and Hospital Q."
+ },
+ {
+  "resume_id": "R30",
+  "name": "Dr Synthetic 30",
+  "degrees": [
+   "MBBS",
+   "MD Anaesthesia"
+  ],
+  "college": "Private College E",
+  "skills": [
+   "pain management",
+   "airway management",
+   "teaching",
+   "regional anaesthesia"
+  ],
+  "languages": [
+   "English",
+   "Marathi"
+  ],
+  "publications": 6,
+  "experience": [
+   {
+    "role": "Anaesthesia Senior Resident",
+    "org": "Hospital P",
+    "start": 2015,
+    "end": 2020,
+    "area": "anaesthesia",
+    "teaching": true
+   },
+   {
+    "role": "Anaesthesia Consultant",
+    "org": "Hospital Q",
+    "start": 2021,
+    "end": 2026,
+    "area": "anaesthesia",
+    "teaching": true
+   }
+  ],
+  "gaps": [
+   {
+    "start": 2020,
+    "end": 2021,
+    "reason": "illness"
+   }
+  ],
+  "summary": "Anaesthesia doctor with hands-on clinical work at Hospital P and Hospital Q."
+ }
+]
